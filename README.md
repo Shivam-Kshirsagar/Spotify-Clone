@@ -8,7 +8,7 @@ This project recreates the modern Spotify UI with a clean and interactive music 
 - Responsive design for all devices .
 - Play, Pause, Next, Previous controls.
 - Seekbar and volume control
-- Dynamic song playlist
+- Dynamic song playlist.
 
 ## Tech Stack
 - HTML5, CSS3, JavaScript
