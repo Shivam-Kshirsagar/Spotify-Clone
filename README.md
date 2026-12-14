@@ -11,7 +11,7 @@ This project recreates the modern Spotify UI with a clean and interactive music 
 - Dynamic song playlist.
 
 ## Tech Stack
-- HTML5, CSS3, JavaScript
+- HTML5, CSS3, JavaScript.
 
 ## How to Run
 1. Clone the repo
